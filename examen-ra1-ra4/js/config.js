@@ -1,6 +1,6 @@
 // Configuració de l'examen. Quan el professor desplegui l'Apps Script, enganxa aquí l'URL que acaba en /exec.
 export const CONFIG = {
-  api: '', // p. ex. 'https://script.google.com/macros/s/XXXXXXXX/exec'
+  api: 'https://script.google.com/macros/s/AKfycby5QoENpbZ_dFTWDpHX2mtK-xOCoI7vM8Zw0JLFXLptjspyQYrdPUsQJheTH4nelVAU2g/exec',
   exam: {
     centre: 'Institut FP Sanitària Vall d’Hebron (ISVH)',
     cycle: { ca: 'CFGM Farmàcia i Parafarmàcia', es: 'CFGM Farmacia y Parafarmacia' },
